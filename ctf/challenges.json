@@ -1,0 +1,5 @@
+[
+ {"id":"banner","n":"1","name":"Look closer","pts":100,"level":1,"diff":"easy","color":"grn","hint":["The banner shows you","less than it holds."]},
+ {"id":"comment","n":"2","name":"Comment section","pts":200,"level":2,"diff":"medium","color":"lav","hint":["Not everything here renders.","It's wrapped twice."]},
+ {"id":"history","n":"3","name":"Oops","pts":300,"level":3,"diff":"hard","color":"pch","hint":["I leaked a secret and deleted","it. Git didn't forget."]}
+]
