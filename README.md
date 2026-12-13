@@ -3,54 +3,87 @@
 </p>
 
 <p align="center">
-  <a href="#projects"><img src="assets/nav-projects.svg" height="50" alt="01 projects"></a> <a href="#work"><img src="assets/nav-work.svg" height="50" alt="02 how I work"></a> <a href="#stack"><img src="assets/nav-stack.svg" height="50" alt="03 stack"></a> <a href="#ctf"><img src="assets/nav-ctf.svg" height="50" alt="04 break me"></a>
+  <a href="#projects"><img src="assets/nav-projects.svg" height="50" alt="01 projects"></a>
+  <a href="#work"><img src="assets/nav-work.svg" height="50" alt="02 how I work"></a>
+  <a href="#stack"><img src="assets/nav-stack.svg" height="50" alt="03 stack"></a>
+  <a href="#ctf"><img src="assets/nav-ctf.svg" height="50" alt="04 break me"></a>
 </p>
 
 <p align="center">
-  <b>Prabhu Mishra</b> · Android developer and cybersecurity student.<br>
+  <b>Android developer and cybersecurity student.</b><br>
   I build Android apps and my own Linux desktop, then try to break things like them.
 </p>
 
-<img src="assets/bash.svg" width="100%" alt="Terminal, ~/.bash_history: sudo pacman -Syu (i use arch btw); ./gradlew assembleRelease (ship NullVault); hyprctl reload (rice it); nmap -sV scanme.nmap.org (the legal target); git commit -m 'build it, then break it'.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/bash.svg">
+  <img src="assets/bash.svg" width="100%" alt="Terminal, ~/.bash_history: sudo pacman -Syu (i use arch btw); ./gradlew assembleRelease (ship NullVault); hyprctl reload (rice it); nmap -sV scanme.nmap.org (the legal target); git commit -m 'build it, then break it'.">
+</picture>
 
 <a name="projects"></a>
-<img src="assets/head-projects.svg" width="100%" alt="01: things I've built">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/head-projects.svg">
+  <img src="assets/head-projects.svg" width="100%" alt="01: things I've built">
+</picture>
 
-<p>
-  <a href="https://github.com/prabhu-mishra/NullVault"><img src="assets/tile-nullvault.svg" width="49%" alt="NullVault"></a>
-  <a href="https://github.com/prabhu-mishra/NullRoot-Shell"><img src="assets/tile-shell.svg" width="49%" alt="NullRoot-Shell"></a>
-  <a href="https://github.com/prabhu-mishra/NullRoot-Marketplace"><img src="assets/tile-marketplace.svg" width="49%" alt="NullRoot-Marketplace"></a>
-  <a href="https://github.com/prabhu-mishra/NullRoot-Apps"><img src="assets/tile-apps.svg" width="49%" alt="NullRoot-Apps"></a>
+<p align="center">
+  <a href="https://github.com/prabhu-mishra/NullVault"><img src="assets/tile-nullvault.svg" alt="NullVault: privacy-first Android password manager"></a>
+  <a href="https://github.com/prabhu-mishra/NullRoot-Shell"><img src="assets/tile-shell.svg" alt="NullRoot-Shell: Material 3 Expressive desktop shell for Hyprland"></a>
+  <a href="https://github.com/prabhu-mishra/NullRoot-Marketplace"><img src="assets/tile-marketplace.svg" alt="NullRoot-Marketplace: themes, wallpapers, plugins and widgets for NullRoot-Shell"></a>
+  <a href="https://github.com/prabhu-mishra/NullRoot-Apps"><img src="assets/tile-apps.svg" alt="NullRoot-Apps: AppImages that act like installed apps"></a>
 </p>
 
 <a name="work"></a>
-<img src="assets/head-work.svg" width="100%" alt="02: how I work">
-<img src="assets/work.svg" width="100%" alt="Build: Android apps in Kotlin and Jetpack Compose; my own Hyprland desktop, NullRoot-Shell; Linux tools in Python and Bash. Break: blue team fundamentals; red team basics; breaking my own apps before anyone else.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/head-work.svg">
+  <img src="assets/head-work.svg" width="100%" alt="02: how I work">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/work.svg">
+  <img src="assets/work.svg" width="100%" alt="Build: Android apps in Kotlin and Jetpack Compose; my own Hyprland desktop, NullRoot-Shell; Linux tools in Python and Bash. Break: blue team fundamentals; red team basics; breaking my own apps before anyone else.">
+</picture>
 
 <a name="stack"></a>
-<img src="assets/head-stack.svg" width="100%" alt="03: stack">
-<img src="assets/stack.svg" width="100%" alt="Android: Kotlin, Jetpack Compose. Linux: Arch Linux, Bash, Hyprland, Quickshell, QML. Also: Python, TypeScript, Git.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/head-stack.svg">
+  <img src="assets/head-stack.svg" width="100%" alt="03: stack">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/stack.svg">
+  <img src="assets/stack.svg" width="100%" alt="Android: Kotlin, Jetpack Compose, Android. Linux: Arch Linux, Bash, Hyprland, Quickshell, QML. Also: Python, TypeScript, Git.">
+</picture>
 
 <a name="ctf"></a>
-<img src="assets/head-ctf.svg" width="100%" alt="04: break my profile">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/head-ctf.svg">
+  <img src="assets/head-ctf.svg" width="100%" alt="04: break my profile">
+</picture>
 
 I study cybersecurity, so this profile is a target. **3 flags are hidden in this repo.** Find one, prove it, and my bot puts you on the board within a minute.
 
-<img src="assets/ctf-board.svg" width="100%" alt="Challenges: 1. Look closer, 100 points, easy: the banner shows you less than it holds. 2. Comment section, 200 points, medium: not everything here renders, it's wrapped twice. 3. Oops, 300 points, hard: I leaked a secret and deleted it, Git didn't forget.">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/ctf-board.svg">
+  <img src="assets/ctf-board.svg" width="100%" alt="Challenges: 1. Look closer, 100 points, easy: the banner shows you less than it holds. 2. Comment section, 200 points, medium: not everything here renders, it's wrapped twice. 3. Oops, 300 points, hard: I leaked a secret and deleted it, Git didn't forget.">
+</picture>
 
 <!-- nullroot-debug: c3ludHtxN29zNzgxMV9yc25yNm5uODdxbzl9 -->
 
-**How to submit.** Flags look like `flag{...}`. Hash one together with your own username:
+#### How to play
 
-```bash
-echo -n 'flag{...}:YOUR_GITHUB_USERNAME' | sha256sum
-```
-
-Then open an issue titled `proof: <your hash>`.
+1. Find a flag. They look like `flag{...}`.
+2. Hash it together with your own GitHub username:
+   ```bash
+   echo -n 'flag{...}:YOUR_GITHUB_USERNAME' | sha256sum
+   ```
+3. Open an issue titled `proof: <your hash>`. The bot replies within a minute.
 
 <a href="https://github.com/prabhu-mishra/prabhu-mishra/issues/new?title=proof:%20PASTE_HASH_HERE"><img src="assets/submit.svg" height="48" alt="Submit a proof"></a>
 
-<img src="assets/ctf-scoreboard.svg" width="100%" alt="Hall of hackers scoreboard, updated by a bot after every capture">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/ctf-scoreboard.svg">
+  <img src="assets/ctf-scoreboard.svg" width="100%" alt="Hall of hackers scoreboard, redrawn by a bot after every capture">
+</picture>
 
 <sub>Why a hash? Issue titles are public. Your proof only works with your username, so nobody can copy it, and the real flags never appear in this repo's code.</sub>
 

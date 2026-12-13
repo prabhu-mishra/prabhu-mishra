@@ -3,7 +3,7 @@
 Players open an issue titled `proof: <sha256 of "flag:username">`.
 The real flags live only in the FLAGS repository secret, and a proof is bound to the
 submitter's username, so a public proof can't be reused by anyone else.
-After a capture it redraws assets/ctf-board.svg and assets/ctf-scoreboard.svg.
+After a capture it redraws the board and scoreboard SVGs (desktop in assets/, phone in assets/m/).
 """
 import hashlib, json, os, re, pathlib, datetime, sys
 
@@ -50,6 +50,8 @@ else:
 
 ranked = sorted(solvers.items(), key=lambda kv: (-kv[1]["points"], kv[1]["last"]))
 solves = {c["id"]: sum(c["id"] in s["flags"] for s in solvers.values()) for c in challenges}
-(ROOT / "assets" / "ctf-board.svg").write_text(render.board(challenges, solves))
-(ROOT / "assets" / "ctf-scoreboard.svg").write_text(render.scoreboard(ranked, len(challenges)))
+for mobile, folder in ((False, ROOT / "assets"), (True, ROOT / "assets" / "m")):
+    folder.mkdir(exist_ok=True)
+    (folder / "ctf-board.svg").write_text(render.board(challenges, solves, mobile))
+    (folder / "ctf-scoreboard.svg").write_text(render.scoreboard(ranked, len(challenges), mobile))
 (ROOT / "comment.md").write_text(msg + "\n")

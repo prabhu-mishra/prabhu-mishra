@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "nullroot-ctf-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ctf/solvers.json assets/ctf-board.svg assets/ctf-scoreboard.svg
+          git add ctf/solvers.json assets/ctf-board.svg assets/ctf-scoreboard.svg assets/m/ctf-board.svg assets/m/ctf-scoreboard.svg
           git diff --cached --quiet || (git commit -m "ctf: update scoreboard" && git push)
 
       - name: Reply and close
