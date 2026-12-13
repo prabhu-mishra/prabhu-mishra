@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Prabhu Mishra (NullRoot) as a Hyprland desktop that cycles through dev, build and break modes. I built it, now break it.">
+  <img src="assets/banner.svg" width="100%" alt="Prabhu Mishra (NullRoot) as a Hyprland desktop that switches between dev and build workspaces.">
 </p>
 
 <p align="center">
