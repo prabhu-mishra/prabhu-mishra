@@ -20,6 +20,7 @@
 </picture>
 
 <a name="projects"></a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/head-projects.svg">
   <img src="assets/head-projects.svg" width="100%" alt="01: things I've built">
@@ -33,6 +34,7 @@
 </p>
 
 <a name="work"></a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/head-work.svg">
   <img src="assets/head-work.svg" width="100%" alt="02: how I work">
@@ -44,6 +46,7 @@
 </picture>
 
 <a name="stack"></a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/head-stack.svg">
   <img src="assets/head-stack.svg" width="100%" alt="03: stack">
@@ -55,6 +58,7 @@
 </picture>
 
 <a name="ctf"></a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/head-ctf.svg">
   <img src="assets/head-ctf.svg" width="100%" alt="04: break my profile">
