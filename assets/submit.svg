@@ -1,3 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" role="img" aria-label="Submit a proof"><rect x="1" y="1" width="298" height="54" rx="27" fill="#FFB4A9"/>
-<path d="M36 18 V40 M36 18 H56 L52 24 L56 30 H36" fill="none" stroke="#15121B" stroke-width="3" stroke-linejoin="round"/>
-<text x="74" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#15121B">submit a proof</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" role="img" aria-label="Submit a proof"><rect x="1" y="1" width="298" height="54" rx="27" fill="#ffb596"/>
+<path d="M36 18 V40 M36 18 H56 L52 24 L56 30 H36" fill="none" stroke="#542106" stroke-width="3" stroke-linejoin="round"/>
+<text x="74" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#542106">submit a proof</text></svg>

@@ -9,9 +9,9 @@ import math
 
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-BG, CARD, LINE = "#15121B", "#1D1924", "#3A3442"
-TXT, SUB, DIM = "#E6E0E9", "#CAC4D0", "#958EA0"
-COL = {"lav": "#CFBCFF", "grn": "#3DDC84", "pch": "#FFB4A9", "yel": "#F2C94C", "sky": "#8FD0FF"}
+BG, CARD, LINE = "#0a0808", "#191412", "#3d302a"
+TXT, SUB, DIM = "#f1dfd8", "#d8c2ba", "#a08d85"
+COL = {"lav": "#ffb596", "grn": "#d2c78f", "pch": "#ff7a5c", "yel": "#ffd27a", "sky": "#ffdbcd"}
 RM = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
 
 
@@ -85,7 +85,7 @@ def scoreboard(ranked, total, mobile=False):
 <path d="M32 76 H{W - 32}" stroke="{LINE}"/>'''
     if not ranked:
         H = 228
-        body = f'''<rect class="ants" x="32" y="100" width="{W - 64}" height="96" rx="16" fill="none" stroke="#5A5266" stroke-width="1.5" stroke-dasharray="6 6"/>
+        body = f'''<rect class="ants" x="32" y="100" width="{W - 64}" height="96" rx="16" fill="none" stroke="#6b574e" stroke-width="1.5" stroke-dasharray="6 6"/>
 <text x="{W / 2}" y="142" text-anchor="middle" font-family="{SANS}" font-size="19" font-weight="600" fill="{TXT}">Nobody has broken in yet.</text>
 <text x="{W / 2}" y="170" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{SUB}">first blood is still up for grabs</text>'''
         label = "Hall of hackers: nobody has broken in yet."
@@ -98,7 +98,7 @@ def scoreboard(ranked, total, mobile=False):
             pip0 = W - (200 if mobile else 320)
             pips = "".join(f'<rect x="{pip0 + k * 22}" y="{y + 9}" width="14" height="14" rx="4" fill="{COL["grn"] if k < len(s["flags"]) else LINE}"/>' for k in range(total))
             tag = f'<text x="{86 + (len(name) + 1) * 10.4 + 12:.0f}" y="{y + 22}" font-family="{MONO}" font-size="14" fill="{COL["yel"]}">full clear</text>' if full and not mobile else ""
-            rows.append(f'''{f'<rect x="20" y="{y - 8}" width="{W - 40}" height="48" rx="14" fill="#241E2E"/>' if i == 0 else ""}
+            rows.append(f'''{f'<rect x="20" y="{y - 8}" width="{W - 40}" height="48" rx="14" fill="#2c2421"/>' if i == 0 else ""}
 <circle cx="56" cy="{y + 16}" r="15" fill="{medal[i] if i < 3 else LINE}"/><text x="56" y="{y + 21}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="{BG if i < 3 else TXT}">{i + 1}</text>
 <text x="86" y="{y + 22}" font-family="{MONO}" font-size="17" font-weight="700" fill="{COL["yel"] if full and mobile else TXT}">@{escape(name)}</text>{tag}
 {pips}<text x="{W - 32}" y="{y + 22}" text-anchor="end" font-family="{MONO}" font-size="17" font-weight="700" fill="{COL["lav"]}">{s["points"]}</text>''')
