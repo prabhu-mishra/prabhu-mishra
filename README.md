@@ -11,7 +11,12 @@
 
 <p align="center">
   <b>Android developer and cybersecurity student.</b><br>
-  I build Android apps and my own Linux desktop, then try to break things like them.
+  I build Android apps and my own Linux desktop shell, then try to break things like them.
+</p>
+
+<p align="center">
+  <a href="https://prabhu-mishra.github.io"><img src="assets/portfolio.svg" height="48" alt="Open my portfolio"></a><br>
+  You can break that one too.
 </p>
 
 <picture>
@@ -42,7 +47,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/work.svg">
-  <img src="assets/work.svg" width="100%" alt="Build: Android apps in Kotlin and Jetpack Compose; my own Hyprland desktop, NullRoot-Shell; Linux tools in Python and Bash. Break: blue team fundamentals; red team basics; breaking my own apps before anyone else.">
+  <img src="assets/work.svg" width="100%" alt="Build: Android apps in Kotlin and Jetpack Compose; my own Hyprland shell, NullRoot-Shell; Linux tools in Python and Bash. Break: blue team fundamentals; red team basics; breaking my own apps before anyone else.">
 </picture>
 
 <a name="stack"></a>
