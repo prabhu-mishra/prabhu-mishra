@@ -1,7 +1,11 @@
-<a href="https://prabhu-mishra.github.io"><picture>
-  <source media="(max-width: 600px)" srcset="assets/m/banner.svg">
-  <img src="assets/banner.svg" width="100%" alt="Prabhu Mishra, in big letters that fall down and build themselves back up">
-</picture></a>
+<p align="center">
+  <a href="https://prabhu-mishra.github.io">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/m/banner.svg">
+      <img src="assets/banner.svg" width="100%" alt="Prabhu Mishra, in big letters that fall down and build themselves back up">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <b>Android developer and cybersecurity student.</b><br>
